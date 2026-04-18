@@ -157,8 +157,11 @@ export default function App() {
           <div style={{marginBottom:"2rem"}}>
             <h2 style={{fontSize:15,fontWeight:500,marginBottom:"1rem",paddingBottom:6,borderBottom:"0.5px solid var(--color-border-tertiary)"}}>Class routine</h2>
             {DAYS.map(day => groupedRoutine[day].length===0 ? null : (
-              <div key={day} style={{marginBottom:14}}>
-                <p style={{fontSize:12,fontWeight:500,color:"var(--color-text-secondary)",margin:"0 0 6px",textTransform:"uppercase",letterSpacing:"0.05em"}}>{day}</p>
+              <div key={day} style={{marginBottom:16}}>
+                <div style={{display:"flex",alignItems:"center",gap:10,margin:"0 0 8px"}}>
+                  <span style={{fontSize:13,fontWeight:500,color:"var(--color-text-primary)"}}>{day}</span>
+                  <div style={{flex:1,height:"0.5px",background:"var(--color-border-tertiary)"}}/>
+                </div>
                 {groupedRoutine[day].map(r=>(
                   <div key={r.id} style={{background:"var(--color-background-primary)",border:"0.5px solid var(--color-border-tertiary)",borderRadius:10,padding:"10px 14px",marginBottom:6}}>
                     {editRoutine===r.id ? (
@@ -198,7 +201,7 @@ export default function App() {
           </div>
 
           {/* University Courses */}
-          <div>
+          <div style={{borderTop:"2px solid var(--color-border-secondary)",paddingTop:"1.5rem",marginTop:"0.5rem"}}>
             <h2 style={{fontSize:15,fontWeight:500,marginBottom:"1rem",paddingBottom:6,borderBottom:"0.5px solid var(--color-border-tertiary)"}}>University courses</h2>
             <div style={{display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:8,marginBottom:10}}>
               {["Done","Ongoing","Planned"].map(s=>(
