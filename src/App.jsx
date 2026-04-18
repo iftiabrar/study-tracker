@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const SK = "spt_v2";
 
@@ -375,6 +376,7 @@ export default function App() {
           />
         </div>
       )}
+      <SpeedInsights />
     </div>
   );
 }
