@@ -1,1 +1,58 @@
- 
+ :root {
+  /* Text */
+  --color-text-primary: #1a1915;
+  --color-text-secondary: #6b6961;
+
+  /* Surfaces */
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f5f4ef;
+
+  /* Borders */
+  --color-border-secondary: #d3d1c7;
+  --color-border-tertiary: #e5e3db;
+
+  /* Type */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+/* Screen-reader-only heading used in App.jsx */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Accent the range + checkbox controls to match the app palette */
+input[type="range"] {
+  accent-color: #7f77dd;
+}
+
+/* Keep native selects legible on all platforms */
+select,
+input {
+  font-family: inherit;
+}
