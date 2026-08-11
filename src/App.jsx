@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const SK = "spt_v5";
 const CURR_SK = "aiub_cse_unlock_v2";
@@ -866,6 +867,7 @@ function AddRoutineForm({ onAdd, onCancel, availableCourses }) {
           Pick a time and room{twoDay ? " for both days" : ""} to continue.
         </p>
       )}
+      <SpeedInsights />
     </div>
   );
 }
